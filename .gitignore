@@ -1,0 +1,5 @@
+build/
+external/
+examples/out/
+python/pathtracer/*.so
+__pycache__/
