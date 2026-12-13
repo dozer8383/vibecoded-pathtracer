@@ -1,6 +1,11 @@
 # pathtracer
 
-GPU path tracer for NVIDIA RTX cards (tuned for Ada / RTX 4070). It's built on OptiX 9.1 hardware ray tracing and controlled from Python.
+### First, why
+Because my dad's Claude usage had a lot left over.
+
+## Vibe documentation:
+
+100% vibecoded GPU path tracer for NVIDIA RTX cards (tuned for Ada / RTX 4070). It's built on OptiX 9.1 hardware ray tracing and controlled from Python.
 
     import pathtracer as pt
     r = pt.Renderer(1280, 720, denoise=True)
